@@ -139,16 +139,23 @@
           </div>
           <div class="flex flex-col">
             <div class="flex items-center gap-2">
-              <span class="font-display font-bold text-slate-900 dark:text-white text-base sm:text-lg tracking-tight group-hover:text-terracotta transition-colors">
+              <!-- TÍTULO EN PANTALLAS GRANDES (se oculta en móviles) -->
+              <span class="font-display font-bold text-slate-900 dark:text-white text-base sm:text-lg tracking-tight group-hover:text-terracotta transition-colors hidden sm:block">
                 Vibe Coding Profile Cards
+              </span>
+              <!-- TÍTULO EN MÓVILES (se oculta a partir de 'sm') -->
+              <span class="font-display font-bold text-slate-900 dark:text-white text-base tracking-tight group-hover:text-terracotta transition-colors block sm:hidden">
+                VC Cards
               </span>
               <span class="px-2 py-0.5 text-xs font-bold uppercase tracking-wider rounded-md bg-terracotta-100 text-terracotta dark:bg-terracotta-900/40 dark:text-terracotta-300 border border-terracotta/20">
                 Ejercicio JSON
               </span>
             </div>
+            <!---- 
             <span class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium hidden sm:block">
               Creatividad e Innovación Audiovisual • Facultad de Comunicación y Documentación
             </span>
+            --->
           </div>
         </a>
 
@@ -356,10 +363,15 @@
       <div class="text-center md:text-left">
         <div class="font-display font-bold text-slate-900 dark:text-white text-sm sm:text-base flex items-center justify-center md:justify-start gap-2">
           <span class="w-2.5 h-2.5 rounded-full bg-terracotta"></span>
-          <span>Vibe Coding Architecture SPA</span>
+          <span>Vibe Coding para diseño de SPA</span>
         </div>
+        <span class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium hidden sm:block">
+           <a href="https://github.com/mgea/Criav" target="_blank" rel="noopener noreferrer" >
+              Creatividad e Innovación Audiovisual • Grado en Comunicación Audiovisual 
+            </span>
+          </a>
         <p class="text-xs sm:text-sm text-slate-500 mt-0.5">
-          Grado en Comunicación Audiovisual • Universidad de Granada
+          Facultad de Comunicación y Documentación • Universidad de Granada
         </p>
       </div>
 
