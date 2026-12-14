@@ -1,9 +1,7 @@
 
 # UI_Cards
 
-
-
-
+CCBY mgea, 14/12/2026 Usando VibeCoding (GeminiAI)
 
 
 ##### Guía Maestra de Estilos UI/UX, para crear tu tarjeta de presentación 
