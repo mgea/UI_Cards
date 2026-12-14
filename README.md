@@ -1,4 +1,4 @@
-# ViveCodingCards
+# UI_StyleCards
 
 
 
@@ -6,7 +6,9 @@
 
 Un catálogo técnico, histórico y visual para **identificar, diseñar e implementar**  Tarjetas de Perfil (**Profile Cards**) explorando las tendencias visuales de la web. 
 
+Repositorios actual: https://github.com/mgea/UI_StyleCards
 
+Repositorio relacionado (ProfileCard-launcher) https://github.com/mgea/UI_profileCard
 
 ### Estilos de diseño UI 
 
